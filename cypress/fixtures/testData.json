@@ -1,0 +1,26 @@
+{
+    "users": {
+        "validUser": {
+            "name": "John Doe",
+            "job": "Software Engineer"
+        },
+        "updateUser": {
+            "name": "Jane Smith",
+            "job": "Product Manager"
+        }
+    },
+    "auth": {
+        "validCredentials": {
+            "email": "eve.holt@reqres.in",
+            "password": "cityslicka"
+        },
+        "invalidCredentials": {
+            "email": "invalid@example.com",
+            "password": "wrongpassword"
+        }
+    },
+    "pagination": {
+        "page": 2,
+        "per_page": 6
+    }
+}

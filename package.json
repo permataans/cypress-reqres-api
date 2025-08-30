@@ -1,0 +1,31 @@
+{
+    "name": "cypress-reqres-api-testing",
+    "version": "1.0.0",
+    "description": "Comprehensive ReqRes API testing with Cypress - 2025 Edition",
+    "scripts": {
+        "install:cypress": "npx cypress install",
+        "cy:open": "cypress open",
+        "cy:run": "cypress run",
+        "cy:run:headless": "cypress run --headless",
+        "cy:run:chrome": "cypress run --browser chrome",
+        "cy:run:firefox": "cypress run --browser firefox",
+        "cy:run:api": "cypress run --spec 'cypress/e2e/api/**'",
+        "test:quick:open": "cypress open --e2e --spec 'cypress/e2e/quick-test.cy.js'",
+        "cy:run:robust": "cypress run --spec 'cypress/e2e/api/robust-api-tests.cy.js'",
+        "cy:run:working": "cypress run --spec 'cypress/e2e/working-tests.cy.js'",
+        "test:report": "cypress run && npx mochawesome-merge cypress/reports/html/.jsons/mochawesome*.json > mochawesome.json && npx marge mochawesome.json",
+        "test:with-key": "CYPRESS_API_KEY=$API_KEY cypress run",
+        "test:public-only": "CYPRESS_skipAuthTests=true cypress run",
+        "test:debug": "DEBUG=cypress:* cypress run --spec 'cypress/e2e/api/robust-api-tests.cy.js'",
+        "test:retry": "cypress run --spec 'cypress/e2e/api/robust-api-tests.cy.js' --config retries=3"
+    },
+    "keywords": ["cypress", "api-testing", "reqres", "automation", "testing"],
+    "author": "Your Name",
+    "license": "MIT",
+    "devDependencies": {
+        "cypress": "^13.6.0",
+        "cypress-mochawesome-reporter": "^3.8.0",
+        "mochawesome-merge": "^4.3.0",
+        "mochawesome-report-generator": "^6.2.0"
+    }
+}
